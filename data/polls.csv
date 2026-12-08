@@ -707,17 +707,17 @@ end_date,pollster,sample,party,candidate_id,pct,listed_as
 2026-07-07,Quantus Insights,503 (LV),D,pete_buttigieg,12.9,column
 2026-07-07,Quantus Insights,480 (LV),R,ron_desantis,9,column
 2026-07-07,Quantus Insights,480 (LV),R,ted_cruz,4,column
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,alexandria_ocasio_cortez,12,column
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,andy_beshear,2,column
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,cory_booker,3,column
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,gavin_newsom,15,column
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,jb_pritzker,1,column
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,jon_ossoff,3,column
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,jon_stewart,1,footnote
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,josh_shapiro,4,column
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,kamala_harris,19,column
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,mark_kelly,6,column
-2026-07-06,Manhattan Institute,"1,121 (LV)[ax]",D,pete_buttigieg,13,column
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,alexandria_ocasio_cortez,12,column
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,andy_beshear,2,column
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,cory_booker,3,column
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,gavin_newsom,15,column
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,jb_pritzker,1,column
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,jon_ossoff,3,column
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,jon_stewart,1,footnote
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,josh_shapiro,4,column
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,kamala_harris,19,column
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,mark_kelly,6,column
+2026-07-06,Manhattan Institute,"1,121 (LV)[ay]",D,pete_buttigieg,13,column
 2026-07-04,Zogby,375 (LV),R,glenn_youngkin,1,footnote
 2026-07-04,Zogby,375 (LV),R,jd_vance,51,column
 2026-07-04,Zogby,375 (LV),R,marco_rubio,13,column
@@ -971,22 +971,22 @@ end_date,pollster,sample,party,candidate_id,pct,listed_as
 2026-05-25,Emerson College,432 (LV),R,robert_kennedy_jr,3.1,column
 2026-05-25,Emerson College,432 (LV),R,ron_desantis,5.4,column
 2026-05-25,Emerson College,432 (LV),R,ted_cruz,0.7,column
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,alexandria_ocasio_cortez,12,column
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,andy_beshear,3,column
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,bernie_sanders,9,footnote
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,cory_booker,7,column
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,gavin_newsom,13,column
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,gretchen_whitmer,0,footnote
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,jb_pritzker,1,column
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,alexandria_ocasio_cortez,12,column
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,andy_beshear,3,column
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,bernie_sanders,9,footnote
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,cory_booker,7,column
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,gavin_newsom,13,column
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,gretchen_whitmer,0,footnote
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,jb_pritzker,1,column
 2026-05-20,Overton Insights,509,R,jd_vance,39,column
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,josh_shapiro,8,column
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,kamala_harris,9,column
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,josh_shapiro,8,column
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,kamala_harris,9,column
 2026-05-20,Overton Insights,509,R,marco_rubio,32,column
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,mark_kelly,4,column
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,mark_kelly,4,column
 2026-05-20,Overton Insights,509,R,nikki_haley,4,column
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,pete_buttigieg,16,column
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,pete_buttigieg,16,column
 2026-05-20,Overton Insights,509,R,ron_desantis,9,column
-2026-05-20,Overton Insights,"1,337 (LV)[bj]",D,wes_moore,2,footnote
+2026-05-20,Overton Insights,"1,337 (LV)[bk]",D,wes_moore,2,footnote
 2026-05-19,Daily Mail/JL Partners,496 (LV),R,jd_vance,47,column
 2026-05-19,Daily Mail/JL Partners,496 (LV),R,kristi_noem,1,footnote
 2026-05-19,Daily Mail/JL Partners,496 (LV),R,marco_rubio,18,column
@@ -2083,14 +2083,14 @@ end_date,pollster,sample,party,candidate_id,pct,listed_as
 2025-09-08,YouGov,519 (A),D,tim_walz,5,column
 2025-09-08,YouGov,"1,114 (A)",R,tulsi_gabbard,1,footnote
 2025-09-08,YouGov,"1,114 (A)",R,vivek_ramaswamy,2,column
-2025-09-02,YouGov/Yahoo,"1,690 (A)[dl]",D,alexandria_ocasio_cortez,12,column
-2025-09-02,YouGov/Yahoo,"1,690 (A)[dl]",D,gavin_newsom,21,column
-2025-09-02,YouGov/Yahoo,"1,690 (A)[dl]",D,gretchen_whitmer,2,column
-2025-09-02,YouGov/Yahoo,"1,690 (A)[dl]",D,jb_pritzker,7,column
-2025-09-02,YouGov/Yahoo,"1,690 (A)[dl]",D,josh_shapiro,4,column
-2025-09-02,YouGov/Yahoo,"1,690 (A)[dl]",D,kamala_harris,19,column
-2025-09-02,YouGov/Yahoo,"1,690 (A)[dl]",D,pete_buttigieg,10,column
-2025-09-02,YouGov/Yahoo,"1,690 (A)[dl]",D,tim_walz,4,column
+2025-09-02,YouGov/Yahoo,"1,690 (A)[dm]",D,alexandria_ocasio_cortez,12,column
+2025-09-02,YouGov/Yahoo,"1,690 (A)[dm]",D,gavin_newsom,21,column
+2025-09-02,YouGov/Yahoo,"1,690 (A)[dm]",D,gretchen_whitmer,2,column
+2025-09-02,YouGov/Yahoo,"1,690 (A)[dm]",D,jb_pritzker,7,column
+2025-09-02,YouGov/Yahoo,"1,690 (A)[dm]",D,josh_shapiro,4,column
+2025-09-02,YouGov/Yahoo,"1,690 (A)[dm]",D,kamala_harris,19,column
+2025-09-02,YouGov/Yahoo,"1,690 (A)[dm]",D,pete_buttigieg,10,column
+2025-09-02,YouGov/Yahoo,"1,690 (A)[dm]",D,tim_walz,4,column
 2025-08-31,Leger,328 (LV),D,alexandria_ocasio_cortez,10,column
 2025-08-31,Leger,328 (LV),D,gavin_newsom,24,column
 2025-08-31,Leger,328 (LV),D,gretchen_whitmer,2,column
@@ -2328,16 +2328,16 @@ end_date,pollster,sample,party,candidate_id,pct,listed_as
 2025-06-25,Emerson College,416 (RV),R,tulsi_gabbard,1,footnote
 2025-06-25,Emerson College,416 (RV),R,vivek_ramaswamy,1,column
 2025-06-25,Emerson College,404 (RV),D,wes_moore,2,footnote
-2025-06-16,co/efficient,"1,035 (LV)[dx]",D,alexandria_ocasio_cortez,14,column
+2025-06-16,co/efficient,"1,035 (LV)[dy]",D,alexandria_ocasio_cortez,14,column
 2025-06-16,co/efficient,"1,035 (LV)",R,donald_trump,24,column
-2025-06-16,co/efficient,"1,035 (LV)[dx]",D,gavin_newsom,21,column
+2025-06-16,co/efficient,"1,035 (LV)[dy]",D,gavin_newsom,21,column
 2025-06-16,co/efficient,"1,035 (LV)",R,jd_vance,61,column
-2025-06-16,co/efficient,"1,035 (LV)[dx]",D,josh_shapiro,3,column
-2025-06-16,co/efficient,"1,035 (LV)[dx]",D,kamala_harris,26,column
+2025-06-16,co/efficient,"1,035 (LV)[dy]",D,josh_shapiro,3,column
+2025-06-16,co/efficient,"1,035 (LV)[dy]",D,kamala_harris,26,column
 2025-06-16,co/efficient,"1,035 (LV)",R,marco_rubio,5,column
-2025-06-16,co/efficient,"1,035 (LV)[dx]",D,pete_buttigieg,11,column
+2025-06-16,co/efficient,"1,035 (LV)[dy]",D,pete_buttigieg,11,column
 2025-06-16,co/efficient,"1,035 (LV)",R,ron_desantis,10,column
-2025-06-16,co/efficient,"1,035 (LV)[dx]",D,tim_walz,10,column
+2025-06-16,co/efficient,"1,035 (LV)[dy]",D,tim_walz,10,column
 2025-06-16,co/efficient,"1,035 (LV)",R,vivek_ramaswamy,6,column
 2025-06-15,McLaughlin & Associates,434 (LV),D,alexandria_ocasio_cortez,7,column
 2025-06-15,McLaughlin & Associates,434 (LV),D,amy_klobuchar,2,footnote
@@ -2543,20 +2543,20 @@ end_date,pollster,sample,party,candidate_id,pct,listed_as
 2025-04-23,YouGov/ The Times,"1,296 (A)",R,tucker_carlson,1,footnote
 2025-04-23,YouGov/ The Times,"1,296 (A)",R,tulsi_gabbard,2,footnote
 2025-04-23,YouGov/ The Times,"1,296 (A)",R,vivek_ramaswamy,4,column
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,alexandria_ocasio_cortez,7,column
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,andy_beshear,1,footnote
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,cory_booker,7,column
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,elizabeth_warren,4,footnote
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,gavin_newsom,7,column
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,gretchen_whitmer,1,column
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,jb_pritzker,3,column
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,josh_shapiro,4,column
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,kamala_harris,28,column
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,mark_kelly,1,footnote
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,pete_buttigieg,9,column
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,rahm_emanuel,1,footnote
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,tim_walz,3,column
-2025-04-23,YouGov/The Times,"1,296 (A)[ef]",D,wes_moore,1,footnote
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,alexandria_ocasio_cortez,7,column
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,andy_beshear,1,footnote
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,cory_booker,7,column
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,elizabeth_warren,4,footnote
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,gavin_newsom,7,column
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,gretchen_whitmer,1,column
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,jb_pritzker,3,column
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,josh_shapiro,4,column
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,kamala_harris,28,column
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,mark_kelly,1,footnote
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,pete_buttigieg,9,column
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,rahm_emanuel,1,footnote
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,tim_walz,3,column
+2025-04-23,YouGov/The Times,"1,296 (A)[eg]",D,wes_moore,1,footnote
 2025-04-14,Atlas Intel,"2,347 (A)",R,glenn_youngkin,3,footnote
 2025-04-14,Atlas Intel,"2,347 (A)",R,jd_vance,60,column
 2025-04-14,Atlas Intel,"2,347 (A)",R,kristi_noem,8,footnote
@@ -2621,22 +2621,22 @@ end_date,pollster,sample,party,candidate_id,pct,listed_as
 2025-04-14,Echelon Insights,"1,014 (LV)",R,tulsi_gabbard,1,footnote
 2025-04-14,Echelon Insights,"1,014 (LV)",R,vivek_ramaswamy,5,column
 2025-04-14,Echelon Insights,449 (LV),D,wes_moore,2,footnote
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,alexandria_ocasio_cortez,21.3,column
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,andy_beshear,2.8,footnote
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,gavin_newsom,6.4,column
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,gretchen_whitmer,3,column
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,jared_polis,0.3,footnote
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,jb_pritzker,3.3,column
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,john_fetterman,0.5,footnote
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,josh_shapiro,4.6,column
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,kamala_harris,27.5,column
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,mark_cuban,3.2,footnote
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,mark_kelly,3.6,footnote
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,pete_buttigieg,14,column
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,roy_cooper,1.3,footnote
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,ruben_gallego,0.5,footnote
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,stephen_a_smith,1,footnote
-2025-04-03,Yale Youth Poll,"4,100 (RV)[el]",D,wes_moore,0.7,footnote
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,alexandria_ocasio_cortez,21.3,column
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,andy_beshear,2.8,footnote
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,gavin_newsom,6.4,column
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,gretchen_whitmer,3,column
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,jared_polis,0.3,footnote
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,jb_pritzker,3.3,column
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,john_fetterman,0.5,footnote
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,josh_shapiro,4.6,column
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,kamala_harris,27.5,column
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,mark_cuban,3.2,footnote
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,mark_kelly,3.6,footnote
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,pete_buttigieg,14,column
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,roy_cooper,1.3,footnote
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,ruben_gallego,0.5,footnote
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,stephen_a_smith,1,footnote
+2025-04-03,Yale Youth Poll,"4,100 (RV)[em]",D,wes_moore,0.7,footnote
 2025-04-01,YouGov/Economist,691 (A),D,alexandria_ocasio_cortez,8,column
 2025-04-01,YouGov/Economist,691 (A),D,bernie_sanders,8,footnote
 2025-04-01,YouGov/Economist,691 (A),D,cory_booker,1,column
