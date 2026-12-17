@@ -22,6 +22,13 @@ end_date,pollster,sample,party,candidate_id,pct,listed_as
 2026-12-14,Echelon Insights,398 (LV),R,thomas_massie,1,footnote
 2026-12-14,Echelon Insights,398 (LV),R,tucker_carlson,2,footnote
 2026-12-14,Echelon Insights,514 (LV),D,wes_moore,1,footnote
+2026-12-11,Clarity Campaign Labs,428 (LV),R,donald_trump_jr,21,column
+2026-12-11,Clarity Campaign Labs,428 (LV),R,jd_vance,31,column
+2026-12-11,Clarity Campaign Labs,428 (LV),R,marco_rubio,17,column
+2026-12-11,Clarity Campaign Labs,428 (LV),R,robert_kennedy_jr,4,column
+2026-12-11,Clarity Campaign Labs,428 (LV),R,ron_desantis,10,column
+2026-12-11,Clarity Campaign Labs,428 (LV),R,ted_cruz,5,column
+2026-12-11,Clarity Campaign Labs,428 (LV),R,tucker_carlson,1,footnote
 2026-12-08,The Washington Post/Ipsos,965 (RV),D,alexandria_ocasio_cortez,8,column
 2026-12-08,The Washington Post/Ipsos,965 (RV),D,andy_beshear,2,column
 2026-12-08,The Washington Post/Ipsos,965 (RV),D,cory_booker,1,column
@@ -144,18 +151,18 @@ end_date,pollster,sample,party,candidate_id,pct,listed_as
 2026-11-24,Yale Youth Poll,"2,027 (RV)",D,wes_moore,0.5,footnote
 2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[r]",D,alexandria_ocasio_cortez,11,column
 2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[r]",D,andy_beshear,2,column
-2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[n]",R,donald_trump_jr,17,column
+2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[o]",R,donald_trump_jr,17,column
 2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[r]",D,gavin_newsom,20,column
 2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[r]",D,jb_pritzker,3,column
-2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[n]",R,jd_vance,37,column
+2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[o]",R,jd_vance,37,column
 2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[r]",D,jon_ossoff,9,column
 2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[r]",D,josh_shapiro,6,column
 2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[r]",D,kamala_harris,34,column
-2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[n]",R,marco_rubio,28,column
-2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[n]",R,nikki_haley,4,column
+2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[o]",R,marco_rubio,28,column
+2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[o]",R,nikki_haley,4,column
 2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[r]",D,pete_buttigieg,9,column
-2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[n]",R,robert_kennedy_jr,6,column
-2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[n]",R,tucker_carlson,3,footnote
+2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[o]",R,robert_kennedy_jr,6,column
+2026-11-23,Harvard CAPS/Harris,"2,150 (RV)[o]",R,tucker_carlson,3,footnote
 2026-11-23,Manhattan Institute,840 (RV),D,abdul_el_sayed,9,footnote
 2026-11-23,Manhattan Institute,840 (RV),D,alexandria_ocasio_cortez,15,column
 2026-11-23,Manhattan Institute,840 (RV),D,andy_beshear,1,column
